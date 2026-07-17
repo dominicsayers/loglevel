@@ -19,5 +19,5 @@ group :test do
   gem 'fuubar', require: false
   gem 'rspec', require: false
   gem 'rspec_junit_formatter', require: false
-  gem 'simplecov', '~> 0.14', require: false
+  gem 'simplecov', '~> 1.0', require: false
 end
